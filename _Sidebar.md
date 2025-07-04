@@ -1,4 +1,4 @@
--[Home](Home)
--[About](About)
--[Contribute](Contribute)
--[Contact](Contact)
+- [Home](Home)
+- [About](About)
+- [Contribute](Contribute)
+- [Contact](Contact)
